@@ -1,0 +1,10 @@
+name = "lean-stack"
+version = "0.1.0"
+defaultTargets = ["Stack", "demo"]
+
+[[lean_lib]]
+name = "Stack"
+
+[[lean_exe]]
+name = "demo"
+root = "Main"
